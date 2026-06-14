@@ -28,6 +28,7 @@ const pranav = {
   interests: ["AI", "Cybersecurity", "Trading", "Startups"],
 };
 ```
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranavvinayak07&layout=compact&theme=tokyonight)
 
 ## 🎯 2026 Goals
 
@@ -50,3 +51,4 @@ const pranav = {
 ---
 
 ### "I don't just learn technology. I build with it."
+
